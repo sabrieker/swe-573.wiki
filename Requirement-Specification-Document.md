@@ -32,31 +32,14 @@
      
      Portal shall provide following functionalities to users;
 
-     *  User Functionalities
+	  	* **User Functionalities :**Portal shall support Member, Salesperson and Manager user types with different privileges for different actions which can be done.
+	  	* **Producer Functionalities:**Portal shall provide Producer Pages with several properties which shall be managed by Manager users.
+	  	* **Product Functionalities:**Portal shall provide Product Pages with a detailed manner and different actions for different users. For example, members shall view product details, on the other hand salesperson shall view details and add them to shopping carts of members for payoff.
+	  	* **Sales Functionalities:**Salesperson shall create shopping carts for members, add several Products according to their quantities and system shall calculate the total amount of products which are on the shopping cart. And sales only shall be paid with Cash option. Other options are not required. 
+		* **Event Page Functionalities:**Manager users shall create Event pages with detailed manner.
+		* **Announcement Page Functionalities:**Manager users shall make several announcements to members via an announcement page.
 
-        Portal shall support Member, Salesperson and Manager user types with different privileges for different actions which can be done.
-
-     *  Producer Functionalities
-
-        Portal shall provide Producer Pages with several properties which shall be managed by Manager users.
-
-     *  Product Functionalities
-
-        Portal shall provide Product Pages with a detailed manner and different actions for different users. For example, members shall view product details, on the other hand salesperson shall view details and add them to shopping carts of members for payoff.
-
-	 *  Sales Functionalities
-
-        Salesperson shall create shopping carts for members, add several Products according to their quantities and system shall calculate the total amount of products which are on the shopping cart. And sales only shall be paid with Cash option. Other options are not required. 
-
-     *  Event Page Functionalities
-
-        Manager users shall create Event pages with detailed manner.
-
-     *  Announcement Page Functionalities
-
-        Manager users shall make several announcements to members via an announcement page.
-
-     Details of these functionalities will be provided at Chapter 4.
+     Details of these functionalities will be covered at Chapter 4.
 
     3. **User classes and characteristics***
 	 
@@ -71,38 +54,116 @@
 	5. **Assumptions and dependencies**
 	 
 	 In this version, printer related requirement is not provided by stakeholders. 
-	 
+	 	 
 3. **System Features**
 
-	1. **User Features**
+	Portal shall support three different types of users with different type of accessibility features.
 	 
-	 Portal shall support three different types of users with different type of accessibility features.
-
-	2. **Producer Features**
-	 
-	 Portal shall provide Producers' pages.
+	1. **Manager User Features**
 	
-	3. **Product Features**
+	  Manager users are administrator of the system and they should be allowed for below actions; They shall have all priviliges provided to users except modifing shopping carts, history data and accessing users passwords.
+
+	  	* All actions which can be done by Member users.
+		* Approve/Deny member registration.
+		* Track stock of products
+		* Track sales via user defined time range. 
+		   
+	  Manager users shall not be allowed for below actions;
+	    * Modify shopping carts, 
+		* Modify history data
+		* Access to users passwords.
+		
+	2. **Salesperson User Features** 
+	 
+	 In addition to member users' actions,salesperson shall create sales for members.
+	 	 
+	3. **Member User Features**
+	 
+	  Member users shall allowed for below actions;
+	   
+	   * Register to system with their boun email address, name-surname.
+	   * Login to system after approval by Managed users.
+	   * Request password update when it is forgetten.
+	   * Apply for work announcements
+	   * Attend events.
+	   * Comment events. 
+	   * Upload photo to events, if member is attended.
+	   * Manage their profile pages with Name,Surname, Description, Birthday, email, photo.
+	   * Manage profile details privacy by availability for public, members or nobody.
+	   * View old shopping carts.
+	   * Rate products from 1 star to 5 stars.
+	   * Comment on items with experiences, recipes, as free text area.
+	   * All actions which can be done by public users.
+	
+	4. **Public User Features**
+	  
+	   * View Product details.
+	   * View Producers details.
+	   * View all type of announcements details.
+	   * View Event pages.
+	   * View Announcement pages.	   
+	   
+	5. **Producer Features**
+	 
+	 Portal shall provide Producers' pages managed by manager users. Page should have below features;
+	   
+	 * **Name :** It can be individuals or groups (i.e. other cooperatives)
+	 * **Description :** general information about producer.
+	 * **Location :** Free text area with 255 character. City and town should be given.
+	 * **Photos :** Photos of producer/workplace/farm.
+	   
+	6. **Product Features**
 	 
 	 Portal shall provied a detailed Product page with below properties.
-	
-	4. **Sales Features**
 	 
-	 Portal shall provide extra functionality to salesperson users for creating shopping carts for members.
+	 * **Name :** Name of the product.
+	 * **Category :** Which category it belongs.
+	 * **Quantity :** Products can may be based on weight, size, or quantity. It should be identified.
+	 * **Producer :** Producer Name and Location of the product should be shown and linked to Producer page
+	 * **Description :** General information about the product.
+	 * **Rate :** Average rate of the product given by member users. If it has not rated, it should be stated as 'not rated yet'
+	 * **Comments:** comments shared by member users.
+	 * **Photo :** Photo of the product.
+	 * **Specific Properties :** Like Organic, Free range etc.
+	
+	7. **Sales Features**
+	 
+	 Portal shall provide creating shopping carts for only to salesperson users. Sales feature shall have below features;
+	   
+	 * **Member user :** should be selected from list.
+	 * **Items:** Salesperson should select item, identify quantity and add to the cart.
+	 * **Calculate:** when salesperson hits calculate action system should show total price of the shopping cart.
+	 * **Finalize :** After salesperson receive money as cash, end of the shopping session salesperson finalize the session. And sold shopping cart is added to Members shopping carts list.
     
-	5. **Event Page Features**
+	8. **Event Page Features**
 	 
 	 Manager users shall manage event pages with below properties.
+
+	 * **Name :** Name of the event.	
+	 * **Description :** Details of the event.
+	 * **Time :** Start and End date,time information.
+	 * **Attendants :** Member users who applied for this event.
+	 * **Type :** Events can be work or trip, it should be selected.
+	 * **Photos :** Manager users and attendant Members can upload photos of trip event.
+	 * **Comments :** Members can state comments for event.
 	
-	6. **Announcement Page Features**
+	9. **Announcement Page Features**
 	
-	 Manager users shall manage announcements with below details.
+	 Manager users shall manage announcements  such as: “Fresh Eggs from Gebze arrived. Come and get them before they are all gone.”. These announcements should be seen at announcement page.
 
 5. **Other Nonfunctional Requirements**
-	2. **Safety requirements**
-	3. **Security requirements**
-	4. **Software quality attributes**
-	5. **Project documentation**
-	6. **User documentation**
 
+	1. **Safety requirements**
+	
+	 Sales data can not be modified by any kind of users.
+	 Users' password shall be stored as encrypted and can not be modified by any other users.
+	 
+	2. **Project documentation**
+	 
+	 In the all phase of the project, required documentation will be shared at [SWE573 Repository](https://github.com/sabrieker/swe-573) website.
+	 
+	3. **User documentation**
+    
+	 System should be easy-to-use by all educated users.
+	 
 ***
