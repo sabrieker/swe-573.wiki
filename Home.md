@@ -1,3 +1,6 @@
 Welcome to the swe-573 wiki page!
 
-You can check out [Web Annotation Specification(W3C) and Linked Data](https://github.com/sabrieker/swe-573/wiki/Web-Annotation-Specification(W3C)-and-Linked-Data) or [Git Notes](https://github.com/sabrieker/swe-573/wiki/Git-Notes)
+* [Requirement Specification Document of BOUN Coop Automation Project](https://github.com/sabrieker/swe-573/wiki/Requirement-Specification-Document)
+* [Web Annotation Specification(W3C) and Linked Data](https://github.com/sabrieker/swe-573/wiki/Web-Annotation-Specification(W3C)-and-Linked-Data)
+* [Git Notes](https://github.com/sabrieker/swe-573/wiki/Git-Notes)
+* [Wiki Syntax Notes](https://github.com/sabrieker/swe-573/wiki/Wiki-Syntax-Notes)
