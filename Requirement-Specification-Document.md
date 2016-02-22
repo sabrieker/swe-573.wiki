@@ -165,5 +165,9 @@
 	3. **User documentation**
     
 	 System should be easy-to-use by all educated users.
-	 
+
+6. **Prototype**
+
+
+![Draft Prototype](https://raw.githubusercontent.com/sabrieker/swe-573/master/home-page.jpg)	 
 ***
