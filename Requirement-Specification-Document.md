@@ -57,14 +57,14 @@
 	 	 
 3. **System Features**
 
-	Portal shall support three different types of users with different type of accessibility features.
+	Portal shall support four different types of users with different type of accessibility features. And users can be member of any of these roles. Ex: a user can be member,salesperson and manager.
 	 
 	1. **Manager User Features**
 	
-	  Manager users are administrator of the system and they should be allowed for below actions; They shall have all priviliges provided to users except modifing shopping carts, history data and accessing users passwords.
+	  Manager users are administrator of the system and they should be allowed for below actions;
 
 	  	* All actions which can be done by Member users.
-		* Approve/Deny member registration.
+		* Approve/Deny member registration. With approval member user shall have an id number.
 		* Track stock of products
 		* Track sales via user defined time range. 
 		   
@@ -82,7 +82,7 @@
 	  Member users shall allowed for below actions;
 	   
 	   * Register to system with their boun email address, name-surname.
-	   * Login to system after approval by Managed users.
+	   * Login to system after approval by Managed users. 
 	   * Request password update when it is forgetten.
 	   * Apply for work announcements
 	   * Attend events.
@@ -101,7 +101,8 @@
 	   * View Producers details.
 	   * View all type of announcements details.
 	   * View Event pages.
-	   * View Announcement pages.	   
+	   * View Announcement pages.	
+	   * Purchase as anonymous.
 	   
 	5. **Producer Features**
 	 
@@ -117,12 +118,14 @@
 	 Portal shall provied a detailed Product page with below properties.
 	 
 	 * **Name :** Name of the product.
+	 * **Stock :** Amount of the product, will be provided by manager user. Can be view by other users.
 	 * **Category :** Which category it belongs.
-	 * **Quantity :** Products can may be based on weight, size, or quantity. It should be identified.
+	 * **Quantity :** Products can may be based on weight, size, or quantity. It should be identified by manager user and view by other users.
+	 * **Price:** Manager user will identify the price of the product for public and member users. They can specify specific price or percentage for member users.
 	 * **Producer :** Producer Name and Location of the product should be shown and linked to Producer page
 	 * **Description :** General information about the product.
-	 * **Rate :** Average rate of the product given by member users. If it has not rated, it should be stated as 'not rated yet'
-	 * **Comments:** comments shared by member users.
+	 * **Rate :** Average rate of the product given by member users who bought the product. If it has not rated, it should be stated as 'not rated yet'. And viewable by all type of users.
+	 * **Comments:** comments shared by member users via free text area. It should be availabe for public users for view. It can not be modified after submit.
 	 * **Photo :** Photo of the product.
 	 * **Specific Properties :** Like Organic, Free range etc.
 	
@@ -130,11 +133,13 @@
 	 
 	 Portal shall provide creating shopping carts for only to salesperson users. Sales feature shall have below features;
 	   
-	 * **Member user :** should be selected from list.
-	 * **Items:** Salesperson should select item, identify quantity and add to the cart.
-	 * **Calculate:** when salesperson hits calculate action system should show total price of the shopping cart.
-	 * **Finalize :** After salesperson receive money as cash, end of the shopping session salesperson finalize the session. And sold shopping cart is added to Members shopping carts list.
+	 * **Member user :** should be selected from list. If it is public user, it should be blank.
+	 * **Items:** Salesperson should select items from Product list, identify quantity and add to the cart.
+	 * **Calculate:** when salesperson hits calculate action, system should show total price of the shopping cart.
+	 * **Finalize :** After salesperson receive money as cash, end of the shopping session salesperson finalize the session. And sold shopping cart is added to Members shopping carts list if it is not public user.
     
+	 Scenario will be shared.
+	 
 	8. **Event Page Features**
 	 
 	 Manager users shall manage event pages with below properties.
@@ -145,12 +150,21 @@
 	 * **Attendants :** Member users who applied for this event.
 	 * **Type :** Events can be work or trip, it should be selected.
 	 * **Photos :** Manager users and attendant Members can upload photos of trip event.
-	 * **Comments :** Members can state comments for event.
+	 * **Comments :** Members can state comments for event. And these comments only available for member users.
 	
 	9. **Announcement Page Features**
 	
 	 Manager users shall manage announcements  such as: “Fresh Eggs from Gebze arrived. Come and get them before they are all gone.”. These announcements should be seen at announcement page.
 
+	10. **Report Features**
+	 
+	 Total sales per product and cumulative, sold items per product and general total over user defined time range should be viewed as a table and bar graph by member users,salesperson users and manager users.
+	
+	11. **Product Categories Features**
+	 
+	 Manager users should be able to modify Categories which is used for Product details. 
+	 
+	 
 5. **Other Nonfunctional Requirements**
 
 	1. **Safety requirements**
