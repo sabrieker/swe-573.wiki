@@ -22,6 +22,10 @@
 
      This document is prepared for stakeholders to achieve common understanding.
 
+    3. **Project Plan**
+
+     Project plan is available at [Project Repository](https://github.com/sabrieker/swe-573/blob/master/Bogazici.University.Coop-.Project.Plan.pdf) 
+
 2. **Overall Description**
 
     1. **Product perspective**
