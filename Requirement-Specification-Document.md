@@ -194,5 +194,9 @@
 6. **Prototype**
 
 
-![Draft Prototype](https://raw.githubusercontent.com/sabrieker/swe-573/master/home-page.jpg)	 
+![Draft Prototype](https://github.com/sabrieker/swe-573/blob/master/home-page.png?raw=true)
+
+![Draft Prototype](https://github.com/sabrieker/swe-573/blob/master/products-page.png?raw=true)	 
+
+![Draft Prototype](https://github.com/sabrieker/swe-573/blob/master/product-detail.png?raw=true)	 
 ***
