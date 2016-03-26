@@ -24,7 +24,7 @@
 
     3. **Project Plan**
 
-     Project plan is available at [Project Repository](https://github.com/sabrieker/swe-573/blob/master/Bogazici.University.Coop-.Project.Plan.pdf) 
+     Project plan is available at [Project Repository](https://github.com/sabrieker/swe-573/blob/master/swe-573.pdf) 
 
 2. **Overall Description**
 
